@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tchella Patisserie · Confeitaria em Goiânia</title>
+<meta name="description" content="Tchella Patisserie, confeitaria criativa no Setor Marista, em Goiânia. Veja as sobremesas e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#14301f;--verde2:#0c2014;--tijolo:#b4552f;--tijolo2:#8f3d1d;--ouro:#d4ae5a;--creme:#f7efe3;--areia:#ecdcc3;--tinta:#1d1a16;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Epilogue',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Cinzel',serif;font-weight:700;line-height:1.08;letter-spacing:.01em}
+a{color:inherit}
+.chev{height:18px;background:repeating-linear-gradient(135deg,var(--tinta) 0 9px,#fff 9px 18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--tijolo);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--tijolo);border-radius:2px;letter-spacing:.02em}
+.btn.o{background:transparent;border-color:var(--ouro);color:var(--ouro)}
+.btn.o.cl{border-color:var(--verde);color:var(--verde)}
+.ey{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ouro);margin-bottom:14px}
+.cl .ey,.ey.t{color:var(--tijolo2)}
+/* topo */
+.topo{background:var(--verde);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .pic{order:-1;aspect-ratio:4/5;overflow:hidden}
+.topo .pic img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px}
+.topo h1{font-size:clamp(2.5rem,11vw,4.6rem);font-weight:900;color:var(--creme);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--ouro);display:block;font-size:.5em;letter-spacing:.14em;margin-top:10px}
+.topo p.l{max-width:34ch;opacity:.92;margin-bottom:28px;font-size:1.1rem}
+.topo .bs{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh;max-height:900px}.topo .pic{order:2;aspect-ratio:auto;height:100%}.topo .tx{align-self:center;padding:60px var(--m)}}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--verde2);display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:center;padding:18px var(--m);text-align:center;font-weight:700}
+.faixa b{font-family:'Cinzel',serif;font-size:2rem;line-height:1}
+/* vitrine */
+section.v{padding:72px var(--m);background:var(--creme)}
+.v>h2,.gal>h2,.casa h2,.dep h2,.ped h2,.dv h2,.hr h2{font-size:clamp(1.9rem,6vw,3rem);margin-bottom:12px}
+.v>p.s{max-width:50ch;margin-bottom:36px;color:#4a4238}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-bottom:6px solid var(--tijolo);display:flex;flex-direction:column;min-width:0;box-shadow:8px 8px 0 var(--areia)}
+.card .pic{aspect-ratio:4/3.4;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .b{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.4rem}
+.card p{color:#4a4238;flex:1}
+.card .btn{min-height:48px;align-self:flex-start}
+@media(min-width:760px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(-n+2){grid-column:span 3}}
+/* casa */
+.casa{background:var(--verde);color:var(--creme);padding:72px var(--m)}
+.casa .g{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.casa .pic{overflow:hidden;border-radius:160px 160px 0 0}
+.casa .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.casa p{max-width:44ch;margin-bottom:22px;opacity:.92}
+@media(min-width:900px){.casa .g{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.casa .g .t{grid-column:1/-1;max-width:60ch}}
+.frase{background:var(--tijolo);color:#fff;padding:80px var(--m);text-align:center}
+.frase p{font-family:'Cinzel',serif;font-weight:700;font-size:clamp(1.7rem,6.4vw,3.2rem);line-height:1.15;max-width:22ch;margin:0 auto}
+/* galeria */
+.gal{padding:72px var(--m);background:var(--areia)}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gg .pic{overflow:hidden;aspect-ratio:1/1}
+.gg .pic img{width:100%;height:100%;object-fit:cover}
+.gg .w{grid-column:1/-1}.gg .w .pic{aspect-ratio:16/9}
+@media(min-width:900px){.gg{grid-template-columns:repeat(3,minmax(0,1fr))}.gg .w{grid-column:span 2}.gg .w .pic{aspect-ratio:2/1}}
+/* depoimentos */
+.dep{background:var(--verde2);color:var(--creme);padding:72px var(--m)}
+.dep blockquote{margin-top:26px;border-left:6px solid var(--ouro);padding:6px 0 6px 22px;font-size:1.25rem;max-width:42ch}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-size:.9rem;color:var(--ouro);font-weight:700;letter-spacing:.08em}
+/* pedido */
+.ped{padding:72px var(--m);background:var(--creme)}
+.ped form{max-width:640px;margin-top:24px;display:grid;gap:16px}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ped legend{font-weight:700;margin-bottom:12px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;background:#fff;border:2px solid var(--areia)}
+.ped label:has(input[type=checkbox]:checked){background:var(--verde);color:var(--creme);border-color:var(--verde)}
+.ped label:has(:focus-visible){outline:3px solid var(--tijolo);outline-offset:2px}
+.ped input[type=text]{padding:0 14px;border:2px solid var(--areia);background:#fff;font-family:inherit}
+.ped [data-msg]{background:var(--areia);padding:16px;font-size:.95rem}
+.ped .btn{width:100%}
+/* dúvidas */
+.dv{padding:72px var(--m);background:var(--areia)}
+.dv details{border-top:2px solid var(--tinta);max-width:720px}
+.dv details:last-of-type{border-bottom:2px solid var(--tinta)}
+.dv summary{font-weight:700;padding:8px 0}
+.dv details p{padding:0 0 18px;max-width:56ch}
+/* horario */
+.hr{background:var(--verde);color:var(--creme);padding:72px var(--m) calc(72px + 90px)}
+.hr .g{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.hr table{border-collapse:collapse;width:100%;max-width:420px}
+.hr td{padding:10px 0;border-bottom:1px solid rgba(247,239,227,.25)}
+.hr td:last-child{text-align:right}
+.hr address{font-style:normal;margin-bottom:22px}
+@media(min-width:900px){.hr .g{grid-template-columns:repeat(2,minmax(0,1fr))}.hr{padding-bottom:72px}}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(180%);transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{display:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+ <div class="pic"><img src="img/hero.jpg" alt="Café gelado em taça e sobremesa com farofa crocante de chocolate" width="1050" height="1400" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="ey" data-abre="0">Confeitaria · Setor Marista, Goiânia</p>
+  <h1 data-abre="1">Tchella <em>Patisserie</em></h1>
+  <p class="l" data-abre="2">Sobremesas, cafés e tortas feitos para a gente sentar, provar e dividir.</p>
+  <div class="bs" data-abre="3"><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="chev"></div>
+<div class="faixa"><b>3,9</b><span>nota no Google · 201 avaliações</span></div>
+
+<section class="v" id="vitrine">
+ <p class="ey t">A vitrine</p>
+ <h2>O que sai da cozinha</h2>
+ <p class="s">Toque em pedir e a conversa já abre no WhatsApp com o item escolhido.</p>
+ <div class="cards">
+  <article class="card" data-entra="sobe"><div class="pic"><img src="img/farofa.jpg" alt="Sobremesa com farofa crocante de chocolate" loading="lazy" width="1140" height="830"></div><div class="b"><h3>Sobremesa de farofa crocante</h3><p>Montinho de farofa de chocolate sobre um recheio branco, servido no prato esmaltado.</p><a data-btn class="btn" data-w="a sobremesa de farofa crocante" href="#">Pedir esta</a></div></article>
+  <article class="card"><div class="pic"><img src="img/domo.jpg" alt="Domo de creme coberto com chocolate granulado" loading="lazy" width="1200" height="800"></div><div class="b"><h3>Domo de chocolate</h3><p>Domo de creme coberto de chocolate granulado.</p><a data-btn class="btn" data-w="o domo de chocolate" href="#">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/morango.jpg" alt="Taça com morangos fatiados" loading="lazy" width="1000" height="1200"></div><div class="b"><h3>Taça de morango</h3><p>Morangos fatiados em flor sobre creme, na taça de vidro.</p><a data-btn class="btn" data-w="a taça de morango" href="#">Pedir esta</a></div></article>
+  <article class="card"><div class="pic"><img src="img/pistache.jpg" alt="Fatia de cheesecake de pistache" loading="lazy" width="1200" height="1000"></div><div class="b"><h3>Cheesecake de pistache</h3><p>Fatia de cheesecake com pistache picado por cima e ao redor.</p><a data-btn class="btn" data-w="o cheesecake de pistache" href="#">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/cafe.jpg" alt="Café gelado em camadas na taça" loading="lazy" width="1000" height="900"></div><div class="b"><h3>Café gelado</h3><p>Em camadas de café, leite e espuma, na taça.</p><a data-btn class="btn" data-w="o café gelado" href="#">Pedir este</a></div></article>
+ </div>
+</section>
+
+<div class="chev"></div>
+<section class="casa">
+ <div class="g">
+  <div class="t"><p class="ey">A casa</p><h2>Porta em arco, tijolo à vista e salão verde</h2></div>
+  <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada de tijolo com porta em arco e o nome Tchella" loading="lazy" width="1050" height="1400"></div></div>
+  <div><p>A entrada é um arco de ferro sobre a parede de tijolo, com o nome da casa em letras de madeira.</p><p>Lá dentro, o salão tem cobertura de vidro, banco de veludo verde, mesa de mármore e piso em zigue-zague preto e branco.</p><div data-entra="foto"><div class="pic" style="border-radius:0"><img src="img/salao.jpg" alt="Salão com banco de veludo verde e piso preto e branco" loading="lazy" width="1050" height="1400" style="aspect-ratio:4/3"></div></div></div>
+ </div>
+</section>
+
+<section class="frase"><p data-palavras>Sobremesa boa pede mesa bonita e tempo para provar.</p></section>
+
+<section class="gal">
+ <p class="ey t">Galeria</p>
+ <h2>De pertinho</h2>
+ <div class="gg">
+  <div class="w"><div class="pic"><img src="img/letreiro.jpg" alt="Letreiro Tchella sobre o arco" loading="lazy" width="1200" height="800"></div></div>
+  <div><div class="pic"><img src="img/colher.jpg" alt="Colher dourada com a farofa de chocolate" loading="lazy" width="800" height="800"></div></div>
+  <div><div class="pic"><img src="img/morango2.jpg" alt="Morangos fatiados de perto" loading="lazy" width="800" height="800"></div></div>
+  <div><div class="pic"><img src="img/pistache2.jpg" alt="Pistache picado no prato" loading="lazy" width="800" height="800"></div></div>
+  <div><div class="pic"><img src="img/piso.jpg" alt="Banquetas douradas sobre o piso preto e branco" loading="lazy" width="800" height="800"></div></div>
+ </div>
+</section>
+
+<section class="dep">
+ <p class="ey">O que dizem</p>
+ <h2>Quem deu 5 estrelas</h2>
+ <blockquote>Lugar lindo, fresquinho em Goiânia que é uma cidade tão quente. Bolo super saboroso, atendimento excepcional, o ambiente externo também é um charme. Amei.<cite>GABRIELLA L. · NO GOOGLE</cite></blockquote>
+</section>
+
+<section class="ped" id="pedido">
+ <p class="ey t">Monte o pedido</p>
+ <h2>O que vai hoje?</h2>
+ <form data-pedido="5562996745846" data-oi="Oi, Tchella! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha o que quiser</legend>
+   <label><input type="checkbox" value="a sobremesa de farofa crocante" checked>Farofa crocante</label>
+   <label><input type="checkbox" value="o domo de chocolate">Domo de chocolate</label>
+   <label><input type="checkbox" value="a taça de morango">Taça de morango</label>
+   <label><input type="checkbox" value="o cheesecake de pistache">Cheesecake de pistache</label>
+   <label><input type="checkbox" value="o café gelado">Café gelado</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Tchella! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5562996745846" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</section>
+
+<section class="dv">
+ <p class="ey t">Dúvidas</p>
+ <h2>Perguntas rápidas</h2>
+ <details><summary>Como faço o pedido?</summary><p>Escolha os itens em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp da casa com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda, das 13h às 19h. De terça a sábado, das 11h às 19h. Domingo fechado.</p></details>
+ <details><summary>Dá para ir aí?</summary><p>Dá sim: R. 145, 90 - St. Marista, Goiânia - GO.</p></details>
+</section>
+
+<footer class="hr" id="onde">
+ <div class="g">
+  <div><p class="ey">Onde e quando</p><h2>Venha provar</h2>
+   <address>R. 145, 90 - St. Marista<br>Goiânia - GO, 74170-080</address>
+   <a data-btn class="btn o" href="https://wa.me/5562996745846" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <table><tr><td>Segunda</td><td>13h às 19h</td></tr><tr><td>Terça a sábado</td><td>11h às 19h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+ </div>
+</footer>
+<a data-btn class="btn fixo" id="fixo" href="#pedido">Montar meu pedido</a>
+<script>
+(function(){var f=document.getElementById('fixo');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t();
+document.querySelectorAll('[data-w]').forEach(function(a){a.href='https://wa.me/5562996745846?text='+encodeURIComponent('Oi, Tchella! Vim pelo site e quero pedir '+a.dataset.w+'. O que tem hoje e qual o valor?');a.target='_blank';a.rel='noopener'})})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
